@@ -169,4 +169,4 @@ cmake -S groundstation -B groundstation/build && cmake --build groundstation/bui
 
 ## License
 
-GPL-2.0 (required for Linux kernel modules). See the `SPDX-License-Identifier` header in each source file.
+GPL-3.0 (required for Linux kernel modules). See the `SPDX-License-Identifier` header in each source file.
